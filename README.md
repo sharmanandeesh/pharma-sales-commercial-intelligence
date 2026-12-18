@@ -195,9 +195,3 @@ This project mirrors core pharma sales force effectiveness (SFE) practice work:
 - **Territory alignment** — rep-to-territory matching based on market potential, not geography alone
 
 ---
-
-## Author
-
-**Hitanshu Bansal**
-B.E. Information Technology · UIET, Panjab University, Chandigarh
-[GitHub](https://github.com/Hitanshubansal45) · hitanshubansal45@gmail.com
